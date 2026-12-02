@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA AI - Your Intelligent Assistant</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <div class="brand-icon">N</div>
+                <div>
+                    <h2>NEXORA<span> AI</span></h2>
+                    <small>INTELLIGENCE PLATFORM</small>
+                </div>
+            </div>
+
+            <button class="new-chat" id="newChatBtn">＋ New conversation</button>
+
+            <div class="nav-label">WORKSPACE</div>
+            <button class="nav-item active" data-page="chat">✧ <span>AI Assistant</span></button>
+            <button class="nav-item" data-page="explore">⌕ <span>Explore & Search</span></button>
+            <button class="nav-item" data-page="knowledge">▤ <span>Knowledge Base</span></button>
+            <button class="nav-item" data-page="tools">⚡ <span>AI Tools</span></button>
+
+            <div class="nav-label history-label">RECENT ACTIVITY</div>
+            <div id="historyList" class="history-list">
+                <p class="empty-history">Your conversations will appear here.</p>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="status-dot"></div>
+                <div>
+                    <strong>Local AI Engine</strong>
+                    <small id="connectionStatus">Checking connection...</small>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-area">
+            <header class="topbar">
+                <button class="mobile-menu" id="menuBtn">☰</button>
+                <div class="breadcrumb">Workspace <span>/</span> <strong id="pageTitle">AI Assistant</strong></div>
+                <div class="top-actions">
+                    <span class="model-pill"><i></i> LLAMA 3.2</span>
+                    <div class="avatar">N</div>
+                </div>
+            </header>
+
+            <section class="content">
+                <div class="page active-page" id="chatPage">
+                    <div class="welcome" id="welcome">
+                        <div class="eyebrow"><span></span> YOUR PERSONAL AI WORKSPACE</div>
+                        <h1>Think bigger.<br><span>Ask Nexora.</span></h1>
+                        <p>Your intelligent workspace for ideas, knowledge, research and creativity.</p>
+
+                        <div class="suggestions">
+                            <button class="suggestion" data-prompt="Explain artificial intelligence in simple words.">
+                                <span>✧</span><strong>Learn something</strong><small>Explain a complex topic simply</small>
+                            </button>
+                            <button class="suggestion" data-prompt="Give me five creative business ideas.">
+                                <span>◈</span><strong>Generate ideas</strong><small>Explore new possibilities</small>
+                            </button>
+                            <button class="suggestion" data-prompt="Write a professional project plan for a website.">
+                                <span>▤</span><strong>Create a plan</strong><small>Turn your ideas into action</small>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="chat-messages" id="chatMessages"></div>
+
+                    <div class="composer-wrap">
+                        <form id="chatForm" class="composer">
+                            <textarea id="messageInput" rows="1" placeholder="Message Nexora AI..."></textarea>
+                            <div class="composer-bottom">
+                                <div class="composer-hint">✦ AI can make mistakes. Verify important information.</div>
+                                <button type="submit" id="sendBtn">↑</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="page" id="explorePage">
+                    <div class="section-heading">
+                        <div class="eyebrow">DISCOVER INFORMATION</div>
+                        <h1>Explore the <span>world.</span></h1>
+                        <p>Search quick answers and discover useful knowledge.</p>
+                    </div>
+                    <div class="search-panel">
+                        <h3>Quick Web Search</h3>
+                        <form id="webSearchForm" class="search-form">
+                            <input id="webSearchInput" placeholder="What do you want to explore?">
+                            <button>Search</button>
+                        </form>
+                        <div id="webResults" class="results"></div>
+                    </div>
+                </div>
+
+                <div class="page" id="knowledgePage">
+                    <div class="section-heading">
+                        <div class="eyebrow">KNOWLEDGE DISCOVERY</div>
+                        <h1>Knowledge <span>Base.</span></h1>
+                        <p>Find introductions and summaries from Wikipedia.</p>
+                    </div>
+                    <div class="search-panel">
+                        <h3>Wikipedia Explorer</h3>
+                        <form id="wikiForm" class="search-form">
+                            <input id="wikiInput" placeholder="Search a topic...">
+                            <button>Explore</button>
+                        </form>
+                        <div id="wikiResults" class="results"></div>
+                    </div>
+                </div>
+
+                <div class="page" id="toolsPage">
+                    <div class="section-heading">
+                        <div class="eyebrow">PRODUCTIVITY CENTER</div>
+                        <h1>AI <span>Tools.</span></h1>
+                        <p>Small tools to make your day more interesting.</p>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-symbol">☻</div>
+                        <h3>Random Joke Generator</h3>
+                        <p>Take a quick break and enjoy a random joke.</p>
+                        <button id="jokeBtn" class="primary-button">Generate a joke</button>
+                        <div id="jokeResult" class="joke-result"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

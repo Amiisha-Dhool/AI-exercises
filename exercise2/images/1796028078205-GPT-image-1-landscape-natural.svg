@@ -1,0 +1,64 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       width="1536"
+       height="1024"
+       viewBox="0 0 1536 1024">
+
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#365C45"/>
+        <stop offset="55%" stop-color="#B5A77A"/>
+        <stop offset="100%" stop-color="#D9B99B"/>
+      </linearGradient>
+    </defs>
+
+    <rect width="100%" height="100%" fill="url(#bg)"/>
+
+    <circle cx="1105.92"
+            cy="307.2"
+            r="184.32"
+            fill="#FFFFFF"
+            opacity="0.22"/>
+
+    <circle cx="384"
+            cy="737.28"
+            r="235.52"
+            fill="#FFFFFF"
+            opacity="0.13"/>
+
+    <path d="M0 798.72
+             Q384 512
+             768 798.72
+             T1536 716.8
+             L1536 1024
+             L0 1024 Z"
+          fill="#111827"
+          opacity="0.35"/>
+
+    <text x="50%" y="45%"
+          font-size="56.32"
+          font-family="Arial"
+          fill="white"
+          text-anchor="middle"
+          font-weight="bold">
+      IMAGE PREVIEW
+    </text>
+
+    <text x="50%" y="52%"
+          font-size="25.6"
+          font-family="Arial"
+          fill="white"
+          text-anchor="middle">
+      images, highly detailed composition, beautiful lighting, professional digital artwork, rich visual details
+    </text>
+
+    <text x="50%" y="90%"
+          font-size="22.528"
+          font-family="Arial"
+          fill="white"
+          text-anchor="middle">
+      GPT-image-1 (Demo) | landscape | natural
+    </text>
+
+  </svg>
+  

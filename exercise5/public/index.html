@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MovieMind AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <h2>🎬 MovieMind</h2>
+    <p class="muted">LOCAL AI ASSISTANT</p>
+    <div class="nav">▦ Database Chat</div>
+    <div class="nav">🎥 Movie Finder</div>
+    <div class="nav">😄 Dad Jokes</div>
+    <div class="bottom">● Ollama · MySQL<br><small>No paid AI API</small></div>
+  </aside>
+
+  <main>
+    <header><span>Workspace / Assistant</span><span>● Local mode</span></header>
+    <section id="chat">
+      <div class="welcome" id="welcome">
+        <div class="spark">✦</div>
+        <small>YOUR PERSONAL DATABASE ASSISTANT</small>
+        <h1>What can I help you<br><span>discover today?</span></h1>
+        <p>Ask questions about your database, find movies or enjoy a joke.</p>
+
+        <div class="cards">
+          <button onclick="quick('Show me all sci-fi movies')">▦<b>Database Chat</b><small>Ask questions about MySQL.</small></button>
+          <button onclick="quick('Tell me about Inception')">🎥<b>Movie Finder</b><small>Discover movie information.</small></button>
+          <button onclick="quick('Tell me a programming joke')">😄<b>Dad Jokes</b><small>Enjoy a funny joke.</small></button>
+        </div>
+
+        <h4>TRY ASKING</h4>
+        <div class="suggestions">
+          <button onclick="quick('Find users over 25')">Find users over 25</button>
+          <button onclick="quick('Get movies with rating above 8.5')">Movies above 8.5</button>
+          <button onclick="quick('Count total movies by genre')">Count movies by genre</button>
+        </div>
+      </div>
+      <div id="messages"></div>
+    </section>
+
+    <div class="error" id="error"></div>
+    <footer>
+      <input id="question" placeholder="Ask about movies, database or jokes..."
+        onkeydown="if(event.key==='Enter')send()">
+      <button id="send" onclick="send()">➤</button>
+      <small>ENTER TO SEND · POWERED BY OLLAMA</small>
+    </footer>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
